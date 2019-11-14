@@ -1,1 +1,1 @@
-[deeplink](android-app://com.myApp.package/myApp/www.example.com/configuration?data={&quot;com.sap.configuration.provider.discoveryservice&quot;:[{&quot;email_address&quot;:&quot;user@ae3be903b.preprod.sapmobileplace.com&quot;}]})
+[deeplink](https://www.903bdeeplink.com/configuration?data={&quot;com.sap.configuration.provider.discoveryservice&quot;:[{&quot;email_address&quot;:&quot;user@ae3be903c.preprod.sapmobileplace.com&quot;}]})
